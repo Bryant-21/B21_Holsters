@@ -1,0 +1,50 @@
+# B21_Holsters settings. MOD SETTINGS > Fusion > Holsters and Favorites edits this file; changes there apply within a second.
+# After editing it by hand with the game running: MOD SETTINGS > Fusion Setup > Backups > Reload settings.
+[Holsters]
+# Show holstered weapons on the body in third person.
+bEnabled = true
+# Show them on NPCs too.
+bNPCs = true
+# Weapons an NPC carries but has not equipped show in its free holsters.
+bNPCCarried = true
+# Heavy guns (minigun, Fat Man, missile launcher) are large and clip into the body: off keeps them hidden.
+bHeavyGuns = false
+# Pistols on the thighs.
+bPistols = true
+# Rifles and shotguns on the back.
+bRifles = true
+# One-handed melee weapons (swords, axes, maces) at the hips.
+bOneHandMelee = true
+# Two-handed melee weapons (two-handed swords, hammers, staves) on the back.
+bTwoHandMelee = true
+# Knives in the knife sheath.
+bKnives = true
+# Bows on the back; the quiver follows the bow.
+bBows = true
+# With a bow equipped, show the arrows' quiver on the back.
+bQuiver = true
+# Carry a sheathed shield on the back instead of the arm.
+bShieldOnBack = true
+# Your other favorited weapons show in the free holsters (player only).
+bFavorites = true
+# Your equipped grenade or mine shows on the belt (player only).
+bGrenade = true
+# Your first four favorited aid items (meds, food, drinks) show in the belt pouches, in quick-key order (player only).
+bAid = true
+# Your other favorited items (ammo, holotapes, junk, keys, unworn armor) share the four belt pouches with aid items, in
+# quick-key order (player only).
+bOtherFavorites = true
+# How big the items on the belt (grenade, meds, food, other favorites) show, in percent of their real size: 25 to 100
+# (player only). Weapons in holsters keep their size.
+iBeltItemSize = 75
+# Holstered weapons swing a little on their straps as you run and jump.
+bSway = true
+# Weapon effects (glows, sight dots, glass, particles) show on holstered weapons.
+bWeaponFX = true
+# Dead bodies show what is still in their inventory: off hides everything on corpses.
+bCorpses = true
+# Everyone with nothing worn on the body (no outfit, no chest armor) hides their holstered weapons and items. Power armor
+# counts as armor.
+bHideUnarmored = false
+# Everyone in a settlement hides their holstered weapons and items.
+bHideInSettlements = false
